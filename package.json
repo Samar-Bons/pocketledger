@@ -1,0 +1,36 @@
+{
+  "name": "pocketledger",
+  "version": "0.1.0",
+  "description": "A terminal-based personal finance tracker built in TypeScript with SQLite",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "pocketledger": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "dev": "tsx src/index.ts",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "finance",
+    "ledger",
+    "cli",
+    "sqlite",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "commander": "^13.1.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.13.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
