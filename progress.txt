@@ -4,6 +4,16 @@ Task: Project scaffolding and build toolchain
 Started: 2026-02-10T17:07:00-06:00
 
 ## Codebase Patterns
-(add patterns here as you discover them)
+- ESM-only project (`type: module` in package.json)
+- Uses `NodeNext` for module resolution
+- Strict TypeScript mode enabled
+- Testing with `vitest`
+- CLI built with `commander`
 
+---
+## 2026-02-10 17:09 - US-001: Project scaffolding and build toolchain
+- Scaffolded project with TypeScript, Vitest, and Commander.js
+- Created directory structure for CLI, DB, Models, TUI, Import, and Reports
+- Configured build and test scripts
+- **Learnings:** Use `.js` extensions in imports even for `.ts` files when using NodeNext resolution.
 ---
